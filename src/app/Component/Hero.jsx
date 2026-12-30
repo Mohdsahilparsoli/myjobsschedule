@@ -1,74 +1,39 @@
 import React from "react";
 import "../assets/css/hero-section.css";
-import TypingText from "./TypingText";
-import LogoMarquee from "./LogoMarquee";
 import Image from "next/image";
-import Link from "next/link";
+import CtaButton from "./CtaButton";
+import HeroVisual from "./HeroVisual";
+
 const Hero = () => {
   return (
-    <>
-      <section className="hero">
-        <div className="container">
-          <div className="main-title">
-            <h1 className="fs-90">
-              <span className="width">
-                {" "}
-                A Smarter Schedule for{" "}
-                <span className="main_img">
-                  <Image
-                    src="/hastagline.png"
-                    alt="hastag"
-                    width={200}
-                    height={100}
-                  />
-                </span>{" "}
-              </span>
-              <TypingText />
-            </h1>
-            <h2 className="fs-25">Work Smarter. Inspect More. Drive Less.</h2>
-            <p>
-              My Job Schedule helps home inspectors reduce travel time, complete
-              more inspections, and keep each workday calm and organized. Less
-              driving means more earning, and a smoother day for you and your
-              clients.
-            </p>
+    <section className="hero">
+      <div className="container">
+        <div className="main-title">
+          <h1 className="fs-90">A Smarter Schedule for Home Inspectors</h1>
+          <h2 className="fs-25">Work Smarter. Inspect More. Drive Less.</h2>
+          <p>
+            My Job Schedule saves you at least 30 minutes of scheduling
+            back-and-forth per appointment—and locks your day into one area to
+            cut out hours of traffic every week. Spend less time on the phone
+            and behind the wheel, fit more inspections into your day, and keep
+            your schedule calm and predictable.
+          </p>
 
-            <div className="ain-btns">
-              <Link href={`${process.env.NEXT_PUBLIC_DOMAIN}/organization-login`} className="c-btn" target="_blank">
-                Start Now
-              </Link>
-           
-            </div>
-
-            <small>
-             With no user limits <a href="#"> Discover why.</a>
-            </small>
+          <div className="ain-btns">
+            <CtaButton />
           </div>
 
-          {/* <LogoMarquee /> */}
-
-          <div className="main-vector">
-            <div className="vector-img">
-              <Image
-                src="/vectorcrat.svg"
-                alt="vector"
-                width={185}
-                height={185}
-              />
-            </div>
-            <div className="main-deashboard">
-              <Image
-                src="/hero_image-deashborad.png"
-                alt="dashboard"
-                width={1048}
-                height={496}
-                quality={100}
-              />
-            </div>
-          </div>
+          <small>Unlimited appointments included • Set up in minutes</small>
         </div>
-      </section>
-    </>
+
+        <div className="main-vector">
+          <div className="vector-img">
+            <Image src="/vectorcrat.svg" alt="" width={185} height={185} />
+          </div>
+          <HeroVisual />
+        </div>
+      </div>
+    </section>
   );
 };
 

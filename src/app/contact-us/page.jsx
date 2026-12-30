@@ -2,7 +2,6 @@ import React from "react";
 import Header from "../Component/Header";
 import Footer from "../Component/Footer";
 import Iner_banner from "../Component/Iner_banner";
-import Review from "../Component/Review";
 import Contact_us from "../Component/Contact_us";
 import { ToastContainer } from "react-toastify";
 export const metadata = {
@@ -26,7 +25,6 @@ const page = () => {
         }
       />
       <Contact_us />
-      <Review />
 
       <Footer />
     </>

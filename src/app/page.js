@@ -3,11 +3,11 @@ import Header from './Component/Header'
 import Hero from './Component/Hero'
 import How_work from './Component/How_work'
 import Why_choose from './Component/Why_choose'
-import Category from './Component/Category'
+import Benefits_grid from './Component/Benefits_grid'
 import Trust from './Component/Trust'
-import Review from './Component/Review'
 import GetStarted from './Component/GetStarted'
 import SearchAndBook from './Component/SearchAndBook'
+import Other_industries from './Component/Other_industries'
 import Footer from './Component/Footer'
 export const metadata = {
   title: "A Smarter Schedule for Home Inspectors | Work Smarter, Inspect More",
@@ -66,85 +66,7 @@ const page = () => {
       <SearchAndBook pera="Make your workday easier by reducing unnecessary travel, staying focused on inspections, and keeping your schedule fully organized from start to finish with zero extra effort.
 " bg="carpentry.webp" title="Feel the Difference Today
 " />
-      <Category
-        title="Why It Works Better"
-        subtitle="Work Less, Earn More, Serve Clients Better"
-        description="You save time, serve people better, and grow your business because your schedule is built to support your success rather than slow you down."
-        titleImg="greenwave.png"
-        subtitleImg="blueline.png"
-        features={[
-          {
-            id: 1,
-            name: "Better Time Use",
-            title:
-              "With less driving between appointments, you can spend more of your day completing actual inspections and earning more income from the same working hours.",
-            img: "plumbing.webp",
-          },
-          {
-            id: 2,
-            name: "Higher Earnings",
-            title:
-              "You can fit additional inspections into your weekly schedule, increasing your revenue without making your workdays longer or rushing through important tasks.",
-            img: "electrical.webp",
-          },
-          {
-            id: 3,
-            name: "Smoother Workflow",
-            title:
-              "Your day flows naturally when every inspection is close to the next. You move calmly through your tasks instead of rushing or stressing over travel time.",
-            img: "kitchen.webp",
-          },
-          {
-            id: 4,
-            name: "Happier Clients",
-            title:
-              "Clients appreciate it when you show up on time and prepared. A smooth appointment experience builds trust and helps them feel confident about choosing you.",
-            img: "hvac.webp",
-          },
-          {
-            id: 5,
-            name: "Stronger Reputation",
-            title:
-              "Great service turns into great reviews. With fewer delays and better punctuality, you build a positive reputation that attracts new bookings.",
-            img: "appliance.webp",
-          },
-          {
-            id: 6,
-            name: "Reduced Fuel Costs",
-            title:
-              "Shorter routes mean less fuel and fewer miles on your vehicle, helping you save money on gas and reduce ongoing maintenance costs.",
-            img: "handyman.webp",
-          },
-          {
-            id: 7,
-            name: "Less Stress",
-            title:
-              "A schedule that stays on track takes pressure off you. You spend less time worrying about traffic and more time focused on your work.",
-            img: "cleaning.webp",
-          },
-          {
-            id: 8,
-            name: "Time for Yourself",
-            title:
-              "Finish work earlier with a sense of accomplishment and enjoy more personal time without sacrificing income or professional results.",
-            img: "Pest.webp",
-          },
-          {
-            id: 9,
-            name: "Professional Impression",
-            title:
-              "When clients see an inspector who stays organized and punctual, it shows them they are working with someone reliable and dedicated.",
-            img: "paint.webp",
-          },
-          {
-            id: 10,
-            name: "Fewer Cancellations",
-            title:
-              "Better planning reduces delays and problems that lead to cancellations, keeping your day full, productive, and profitable.",
-            img: "carpentry.webp",
-          },
-        ]}
-      />
+      <Benefits_grid />
 
       <Trust
         title="Easy to Begin"
@@ -173,8 +95,8 @@ const page = () => {
         starlineImg="starline.png"
 
         images={[
-          "draf1.png",
-          "draf2.png"
+          "app-calendar.png",
+          "app-appointments.png"
         ]}
       />
 
@@ -182,13 +104,11 @@ const page = () => {
         title="Try It Today"
         titleImg="yellow.png"
         description="Start now and see how quickly your schedule becomes easier to manage, helping your inspections run smoothly and your customers stay satisfied."
-        buttonText="Get Listed"
-        buttonLink={`${process.env.NEXT_PUBLIC_DOMAIN}/organization-login`}
-        mainImage="never-ever-run-out-of-stock.png"
+        mainImage="app-dashboard.png"
         bigVector="bigvector.png"
         tildeImage="tildarow.png"
       />
-      <Review />
+      <Other_industries />
       <Footer />
     </>
   )
