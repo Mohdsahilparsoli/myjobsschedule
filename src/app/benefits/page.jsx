@@ -4,7 +4,6 @@ import Footer from "../Component/Footer";
 import Iner_banner from "../Component/Iner_banner";
 import Organizations_cmp from "../Component/Organizations_cmp";
 import Organizations from "../Component/Organizations";
-import Review from "../Component/Review";
 import SearchAndBook from "../Component/SearchAndBook";
 import Why_choose from "../Component/Why_choose";
 import Trust from "../Component/Trust";
@@ -151,7 +150,7 @@ const page = () => {
           },
         ]}
         starlineImg="starline.png"
-        images={["draf1.png", "draf2.png"]}
+        images={["app-calendar.png", "app-appointments.png"]}
       />
 
       <Organizations
@@ -181,7 +180,6 @@ const page = () => {
         ]}
       />
 
-      <Review />
 
       <Footer />
     </>

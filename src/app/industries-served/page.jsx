@@ -1,13 +1,13 @@
 import React from "react";
+import "../assets/css/sections.css";
+import Link from "next/link";
 import Header from "../Component/Header";
-import Review from "../Component/Review";
 import Footer from "../Component/Footer";
 import Iner_banner from "../Component/Iner_banner";
-import Support from "../Component/Support";
-import For_customers from "../Component/For_customers";
-import Category from "../Component/Category";
+import Other_industries from "../Component/Other_industries";
 import SearchAndBook from "../Component/SearchAndBook";
-import GetStarted from "../Component/GetStarted";
+import ZoneMap from "../Component/ZoneMap";
+import { OTHER_INDUSTRIES, PRIMARY_INDUSTRY } from "../config/industries";
 
 export const metadata = {
   title: 'Industries Served By My Job Schedule | Smart Scheduling for Field Professionals',
@@ -21,139 +21,61 @@ const page = () => {
     <>
       <Header />
       <Iner_banner
-        text="Industries Served By My Job Schedule
-"
-        sub_text={
-          "We support professionals who travel for on‑site work and depend on organized days. The system helps reduce travel, manage appointments, and offer reliable service across different home and property service industries."
-        }
-      />
-      <For_customers
-        title="Who We Designed This For"
-        subtitle="These professionals rely on clear scheduling, predictable routes, and efficient workdays to serve clients with confidence."
-        image="why1.webp"
-        steps={[
-          {
-            title: "Home Inspectors",
-            description:
-              "Home inspectors use the system to avoid long drives, stay punctual, and complete more inspections each day while keeping their schedule organized and predictable.",
-          },
-          {
-            title: "Rental & Property Inspectors",
-            description:
-              "Property managers and rental inspectors benefit from grouped appointments that keep them within the same neighborhood, making routine visits faster and easier.",
-          },
-          {
-            title: "Specialty Inspectors",
-            description:
-              "Inspectors handling mold, foundation, roof, or energy assessments can manage appointments more efficiently with reduced travel time and clear daily routes.",
-          },
-        ]}
+        text="Industries Served By My Job Schedule"
+        sub_text="Built first for home inspectors, and ready to adapt to other mobile service pros who work across wide territories."
       />
 
-      <Support
-        title="Service Professionals Who Benefit"
-        subtitle="These service providers rely on efficient mobile workflows and appreciate a schedule that keeps their day simple and steady."
-        cards={[
-          {
-            image: "/electrical.jpg",
-            title: "Electricians",
-            description:
-              "Electricians can group their service calls within one area, saving time and helping them complete more repairs without traveling back and forth across the city.",
-          },
-          {
-            image: "/plumbing.jpg",
-            title: "Plumbers",
-            description:
-              "Plumbers benefit from reduced drive time and clear appointment planning, allowing them to respond faster and offer better scheduling to customers.",
-          },
-          {
-            image: "/hvac.jpg",
-            title: "HVAC Technicians",
-            description:
-              "HVAC professionals can stay within one zone daily, making maintenance and repair visits smoother while reducing delays caused by travel.",
-          },
-          {
-            image: "/handyman.jpg",
-            title: "Handyman Services",
-            description:
-              "Handyman teams gain efficiency when all tasks for the day are located nearby, helping them complete more jobs and maintain consistent timing.",
-          },
-          {
-            image: "/appliance.jpg",
-            title: "Appliance Repair Technicians",
-            description:
-              "Repair professionals can manage multiple appointments without long travel interruptions, staying on time and delivering reliable service to every customer.",
-          },
-          {
-            image: "/Pest.jpg",
-            title: "Pest Control Technicians",
-            description:
-              "Pest control teams can handle multiple visits in the same neighborhood, reducing travel and improving service response times.",
-          },
-        ]}
-      />
+      <section className="site-section">
+        <div className="container">
+          <div className="primary-industry">
+            <div>
+              <p className="eyebrow">Built for you today</p>
+              <h2 className="fs-70">{PRIMARY_INDUSTRY.name}</h2>
+              <p>{PRIMARY_INDUSTRY.description}</p>
+              <ul className="check-list">
+                {PRIMARY_INDUSTRY.points.map((point) => (
+                  <li key={point}>{point}</li>
+                ))}
+              </ul>
+              {PRIMARY_INDUSTRY.href && (
+                <Link href={PRIMARY_INDUSTRY.href}>
+                  <strong>See how it works for {PRIMARY_INDUSTRY.name}</strong>
+                </Link>
+              )}
+            </div>
+            <div className="flow-visual">
+              <ZoneMap
+                variant="clustered"
+                label="Map of five home inspections grouped in one neighborhood"
+              />
+            </div>
+          </div>
+
+          <h2 className="fs-70 section-title">Adaptable to Your Field</h2>
+          <p className="section-lead">
+            The same zone-based scheduling can be adapted, with minor changes,
+            for other businesses that travel from job to job.
+          </p>
+          <div className="info-grid">
+            {OTHER_INDUSTRIES.map(({ slug, name, icon: Icon, description, href }) => (
+              <div className="info-card" key={slug}>
+                <Icon className="info-icon" aria-hidden="true" />
+                <h3>{name}</h3>
+                <p>{description}</p>
+                {href && <Link href={href}>Scheduling for {name}</Link>}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <Other_industries />
 
       <SearchAndBook
-        title={"Support your daily workflow"}
-        pera="Use a system that makes managing visits easier, reduces travel time, and helps you stay fully prepared for every inspection."
-        bg="cleaning.webp"
+        title="Are you a home inspector?"
+        pera="Set your zones, share your booking link, and keep every workday in one area."
+        bg="/carpentry.webp"
       />
-      <Category
-        title="Businesses That Benefit From Better Organization"
-        subtitle="These industries rely on planning, punctuality, and dependable daily routes to complete tasks efficiently."
-        description="Efficient scheduling, predictable routes, and organized teams help businesses save time, reduce stress, and improve service quality."
-        titleImg="greenwave.png"
-        subtitleImg="blueline.png"
-        features={[
-          {
-            id: 1,
-            name: "Home Service Companies",
-            title:
-              "Businesses offering multiple home services can keep teams organized and improve service consistency with location‑based booking.",
-            img: "plumbing.webp",
-          },
-          {
-            id: 2,
-            name: "Small Field Service Teams",
-            title:
-              "Teams that handle several calls each day benefit from predictable routes and fewer schedule changes.",
-            img: "electrical.webp",
-          },
-          {
-            id: 3,
-            name: "Real Estate Service Providers",
-            title:
-              "Professionals assisting buyers, sellers, or agents can plan visits smoothly while offering reliable appointment timing.",
-            img: "kitchen.webp",
-          },
-          {
-            id: 4,
-            name: "Local Contractors",
-            title:
-              "Contractors working on repairs or small projects can avoid scattered schedules and stay focused on jobs within one area.",
-            img: "hvac.webp",
-          },
-          {
-            id: 5,
-            name: "Maintenance Providers",
-            title:
-              "Routine maintenance services can streamline their workdays, reduce travel, and complete more tasks with less downtime.",
-            img: "appliance.webp",
-          },
-        ]}
-      />
-
-      <GetStarted
-        title="Try It Today"
-        titleImg="yellow.png"
-        description="Use My Job Schedule to create a smoother, more productive day for your entire team and deliver dependable service to every client."
-        buttonText="Get Listed"
-        buttonLink = {`${process.env.NEXT_PUBLIC_DOMAIN}/organization-login`}
-        mainImage="never-ever-run-out-of-stock.png"
-        bigVector="bigvector.png"
-        tildeImage="tildarow.png"
-      />
-      <Review />
       <Footer />
     </>
   );

@@ -1,7 +1,6 @@
 import React from "react";
 import Header from "../Component/Header";
 import Footer from "../Component/Footer";
-import Review from "../Component/Review";
 import "../assets/css/privacy-policy.css"
 import Terms_conditions from "../Component/Terms_conditions";
 export const metadata = {
@@ -17,7 +16,6 @@ const page = () => {
     <>
       <Header />
      <Terms_conditions/>
-      <Review />
       <Footer />
     </>
   );

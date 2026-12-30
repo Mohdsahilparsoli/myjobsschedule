@@ -1,7 +1,7 @@
 import React from "react";
 import "../assets/css/searchAndBook.css"; // optional external stylesheet
 import Image from "next/image";
-import Link from "next/link";
+import CtaButton from "./CtaButton";
 
 const SearchAndBook = ({
   title = " Search and Book Services in Minutes",
@@ -34,9 +34,7 @@ const SearchAndBook = ({
           <div className="main-click">
               <div className="ain-btns">
                
-                <Link href={`${process.env.NEXT_PUBLIC_DOMAIN}/organization-login`} target="_blank" className="c-btn">
-                  List Your Company
-                </Link>
+                <CtaButton />
               </div>
             </div>
         </div>

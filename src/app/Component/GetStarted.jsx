@@ -1,14 +1,12 @@
 import React from "react";
 import "../assets/css/get_start.css";
 import Image from "next/image";
-import Link from "next/link";
+import CtaButton from "./CtaButton";
 
 const GetStarted = ({
   title,
   titleImg,
   description,
-  buttonText,
-  buttonLink,
   mainImage,
   bigVector,
   tildeImage,
@@ -31,11 +29,7 @@ const GetStarted = ({
             )}
           </h2>
           <p>{description}</p>
-          {buttonText && (
-            <Link className="c-btn" href={buttonLink || "#"} target="_blank">
-              {buttonText}
-            </Link>
-          )}
+          <CtaButton />
         </div>
 
         <div className="cta-container">

@@ -1,0 +1,64 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Roboto,"Helvetica Neue",Arial,sans-serif;color:#22314d;background:#999}
+.s{position:relative;background:#f0f3fb;overflow:hidden;margin-bottom:20px}
+.bar{position:absolute;inset:0 auto 0 0;background:#fff;box-shadow:2px 0 14px #0002;border-top-right-radius:36px;z-index:2}
+.top{height:44px;background:#fff;text-align:right;padding:13px 20px;font-size:14px}
+.nav div{height:33.6px;display:flex;align-items:center;gap:14px;padding-left:12px;font-size:13px;color:#222}
+.nav i{font-size:14px;line-height:0;flex:none}
+.nav .on{background:#4fb3e8;color:#fff;font-weight:700}
+.card{background:#fff;border-radius:8px;box-shadow:0 2px 6px #0002;position:absolute}
+.hd{background:#4fb3e8;color:#fff;font-weight:700;border-radius:6px;box-shadow:0 4px 10px #0003;margin:-16px 10px 14px;padding:17px 12px;font-size:14px}
+table{width:calc(100% - 28px);margin:0 14px;border-collapse:collapse;font-size:12.5px}
+th{text-align:left;padding:8px 6px;color:#111}td{padding:9px 6px;border-top:1px solid #e8ebf0;color:#4a5568}
+.st{display:flex;align-items:center;gap:20px;padding:0 24px;height:101px;width:357px;top:77px}
+.st b{font-size:28px;display:block}.st span{font-size:16px}.dot{width:52px;height:52px;border-radius:12px;background:#dff1fb;color:#1f7fb5;display:grid;place-items:center;font-size:26px}
+.sel{border:1px solid #ccd3dd;border-radius:4px;padding:8px 10px;font-size:13px;margin:0 18px 8px}
+.btn{display:inline-block;background:#4fb3e8;color:#fff;font-size:11px;font-weight:700;border-radius:5px;padding:9px 18px;margin-left:18px}
+.pill{background:#e0f3e6;color:#176437;border-radius:4px;padding:3px 6px;font-size:11px;font-weight:700}
+.cal{table-layout:fixed}.cal td{height:62px;vertical-align:top;text-align:right;border:1px solid #dde2ea;padding:4px;font-size:12px}.cal th{text-align:center;border:1px solid #dde2ea}
+.cal .o{color:#aab2bf}.ev{display:block;text-align:left;font-size:9.5px;border-radius:3px;padding:2px 3px;margin-top:3px;color:#fff;white-space:nowrap;overflow:hidden}
+.e{background:#1f7fb5}.n{background:#b45309}.g{background:#047857}
+</style>
+<div class="s" id="dashboard" style="width:1295px;height:608px">
+ <div class="bar" style="width:168px"><img src="../../public/my_job_schedule_site_logo.png" style="width:128px;margin:10px 14px 0;display:block;height:34px;object-fit:contain">
+ <div class="nav" style="margin-top:3px"><div class="on"><i></i>Dashboard</div><div><i></i>Profile</div><div><i></i>Activity Log</div><div><i></i>Appointments</div><div><i></i>Calendar</div><div><i></i>Category</div><div><i></i>Messages</div><div><i></i>Reports</div></div></div>
+ <div class="top">Hi, <b>Alex Morgan</b></div>
+ <div class="card st" style="left:183px"><div class="dot"></div><div><b>48</b><span>Appointments</span></div></div>
+ <div class="card st" style="left:556px"><div class="dot"></div><div><b>4</b><span>Inspectors</span></div></div>
+ <div class="card st" style="left:930px"><div class="dot"></div><div><b>2</b><span>Categories</span></div></div>
+ <div class="card" style="left:183px;top:215px;width:637px;height:330px"><div class="hd">Appointments</div><table><tr><th>Organization<th>Client Email<th>Zone<th>Date<th>Time
+ <tr><td>Apex Home Inspections<td>mia.carter@example.com<td>East Side<td>01-12-2027<td>9:00 AM
+ <tr><td>Apex Home Inspections<td>d.nguyen@example.com<td>East Side<td>01-12-2027<td>11:00 AM
+ <tr><td>Apex Home Inspections<td>priya.shah@example.com<td>East Side<td>01-12-2027<td>1:30 PM
+ <tr><td>Apex Home Inspections<td>tom.becker@example.com<td>North<td>01-13-2027<td>9:00 AM
+ <tr><td>Apex Home Inspections<td>l.ortiz@example.com<td>North<td>01-13-2027<td>11:30 AM
+ <tr><td>Apex Home Inspections<td>grace.hill@example.com<td>South<td>01-14-2027<td>10:00 AM</table></div>
+ <div class="card" style="left:836px;top:215px;width:451px;height:330px"><div class="hd">Category Management</div><table><tr><th>#<th>Category<th>Sub Category
+ <tr style="background:#f1f3f6"><td>1<td><b>Home Inspection</b><td>
+ <tr><td><td><td>Pre-Purchase<tr><td><td><td>Pre-Listing<tr><td><td><td>New Construction
+ <tr style="background:#f1f3f6"><td>2<td><b>Specialty Inspection</b><td>
+ <tr><td><td><td>Radon Testing</table></div>
+</div>
+<div class="s" id="calendar" style="width:504px;height:829px">
+ <div class="bar" style="width:36px"><div class="nav" style="margin-top:44px"><div><i></i></div><div><i></i></div><div><i></i></div><div><i></i></div><div class="on"><i></i></div><div><i></i></div><div><i></i></div><div><i></i></div></div></div>
+ <div class="top" style="height:22px"></div>
+ <div class="card" style="left:45px;top:78px;width:450px;height:620px"><div class="hd">Organization Calendar</div><div class="sel">Apex Home Inspections</div><span class="btn">SELECT</span>
+ <h3 style="margin:16px 18px 12px;font-size:18px">January 2027</h3><table class="cal" id="cal"></table></div>
+</div>
+<div class="s" id="appointments" style="width:504px;height:829px">
+ <div class="bar" style="width:36px"><div class="nav" style="margin-top:44px"><div><i></i></div><div><i></i></div><div><i></i></div><div class="on"><i></i></div><div><i></i></div><div><i></i></div><div><i></i></div><div><i></i></div></div></div>
+ <div class="top" style="height:22px"></div>
+ <div class="card" style="left:45px;top:78px;width:450px;height:620px"><div class="hd">Appointments</div><div class="sel">Apex Home Inspections</div><span class="btn">SEARCH</span>
+ <table style="margin-top:14px" id="ap"><tr><th>Client<th>Zone<th>Date<th>Time<th>Status</table></div>
+</div>
+<script>
+const ev={5:['g','South'],6:['n','North'],7:['e','East Side'],12:['e','East Side'],13:['n','North'],14:['g','South'],19:['n','North'],20:['e','East Side'],21:['g','South'],26:['e','East Side'],27:['g','South']};
+let h='<tr>'+['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].map(d=>'<th>'+d).join('');
+for(let i=0;i<42;i++){if(i%7==0)h+='<tr>';const d=i-4;const o=d<1||d>31;const n=o?(d<1?31+d:d-31):d;const e=!o&&ev[d];
+h+=`<td class="${o?'o':''}">${n}${e?`<span class="ev ${e[0]}">${e[1]}</span><span class="ev ${e[0]}">${d%2||d==14?3:4} jobs</span>`:''}`}
+cal.innerHTML=h;
+[['Mia Carter','East Side','Jan 12','9:00 AM'],['David Nguyen','East Side','Jan 12','11:00 AM'],['Priya Shah','East Side','Jan 12','1:30 PM'],['Olivia Reed','East Side','Jan 12','4:00 PM'],['Tom Becker','North','Jan 13','9:00 AM'],['Lucia Ortiz','North','Jan 13','11:30 AM'],['Sam Whitfield','North','Jan 13','2:00 PM'],['Grace Hill','South','Jan 14','10:00 AM'],['Noah Kim','South','Jan 14','12:30 PM'],['Emma Doyle','South','Jan 14','3:00 PM'],['Ravi Patel','North','Jan 19','9:00 AM']]
+.forEach(r=>ap.insertAdjacentHTML('beforeend','<tr>'+r.map(c=>'<td>'+c).join('')+'<td><span class="pill">BOOKED</span>'));
+</script>

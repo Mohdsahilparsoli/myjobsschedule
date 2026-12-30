@@ -8,7 +8,7 @@ const Poup = ({loginupdate,login}) => {
     <div  className={`${login?"poup show":"poup"}`}>
        
       <div className="cta">
-        <span className='close-me' onClick={()=>loginupdate(false)}> <img src="icons8-close-50.png" alt="" /></span>
+        <span className='close-me' onClick={()=>loginupdate(false)}> <img src="/icons8-close-50.png" alt="" /></span>
         <h3 className='fs-40'>Are you an ?</h3>
       <div className="cta-butons">
         <Link href={`${process.env.NEXT_PUBLIC_DOMAIN}/organization-backend`} target='_blank' className='c-btn' title='organization'>organization</Link>

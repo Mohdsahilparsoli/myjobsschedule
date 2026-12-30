@@ -3,6 +3,7 @@ import Link from "next/link";
 import React, { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import Poup from "./Poup";
+import { FREE_TRIAL_ENABLED } from "../config/site";
 
 const Header = () => {
   const pathname = usePathname();
@@ -28,7 +29,14 @@ const Header = () => {
     <>
       <header className={`${activeclass ? "custom-header active" : "custom-header"}`}>
         <div className="sticky-header">
-          <p>Join us and enjoy 10% off with the code <strong>NEWUSER</strong>.</p>
+          {FREE_TRIAL_ENABLED ? (
+            <p>
+              Early Adopter Pricing: Lock in $19.95/mo for life — try it free
+              for 14 days.
+            </p>
+          ) : (
+            <p>Join us and enjoy 10% off with the code <strong>NEWUSER</strong>.</p>
+          )}
         </div>
 
         <div className="container">
@@ -37,8 +45,8 @@ const Header = () => {
               <div className="main-logo">
                 <Link href="/">
                   <img
-                    src="my_job_schedule_site_logo.png"
-                    alt="LendCart"
+                    src="/my_job_schedule_site_logo.png"
+                    alt="My Job Schedule"
                     height="84"
                     width="124"
                   />
@@ -94,7 +102,7 @@ const Header = () => {
                 </li>
 
                 <li className={isActive("/contact-us") ? "active" : ""}>
-                  <Link href="contact-us">Contact us</Link>
+                  <Link href="/contact-us">Contact us</Link>
                 </li>
               </ul>
 
