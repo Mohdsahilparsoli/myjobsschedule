@@ -13,7 +13,7 @@ export const metadata = {
   title: 'Benefits of Using My Job Schedule | Save Time & Work Smarter',
   description:
     'Discover how My Job Schedule helps home inspectors save time, stay organized, reduce driving, and deliver a better client experience. Work easier, earn more, and grow your business effortlessly.',
-  robots: 'noindex, nofollow',
+  alternates: { canonical: "/benefits" },
 };
 
 const page = () => {
@@ -99,31 +99,26 @@ const page = () => {
             title: "More Satisfied Clients",
             description:
               "Clients appreciate reliable arrival times, clear communication, and smooth appointments, helping you create a positive experience for every inspection.",
-            image: "faq1.png",
           },
           {
             title: "Stronger Reputation",
             description:
               "Consistent service leads to better reviews and word-of-mouth referrals, helping your business grow naturally without extra marketing.",
-            image: "faq2.png",
           },
           {
             title: "Professional Image",
             description:
               "A calm, organized schedule helps you present yourself as a dependable inspector who respects clients’ time and needs.",
-            image: "faq3.png",
           },
           {
             title: "Increased Repeat Business",
             description:
               "Satisfied clients and real estate agents return when they know they can depend on your punctuality and professionalism.",
-            image: "faq4.png",
           },
           {
             title: "Fewer Cancellations",
             description:
               "When your schedule stays organized and you arrive on time, fewer clients cancel or reschedule, keeping your day steady and productive.",
-            image: "faq5.png",
           },
         ]}
       />

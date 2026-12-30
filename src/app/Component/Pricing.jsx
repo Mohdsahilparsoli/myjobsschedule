@@ -1,10 +1,12 @@
 "use client"; // make it a client component
 import "../assets/css/pricing.css";
 import Price_tab from "./Price_tab";
+import Link from "next/link";
 import { useEffect, useState } from "react";
 
 const Pricing = () => {
   const [result, setResult] = useState([]);
+  const [status, setStatus] = useState("loading");
 
   useEffect(() => {
     const fetchData = async () => {
@@ -12,10 +14,13 @@ const Pricing = () => {
         const res = await fetch("/api/plans", {
           cache: "no-store", // ensure fresh data
         });
+        if (!res.ok) throw new Error(`Plans request failed: ${res.status}`);
         const data = await res.json();
         setResult(data);
+        setStatus(data.length > 0 ? "ready" : "unavailable");
       } catch (error) {
         console.error("Error fetching pricing data:", error);
+        setStatus("unavailable");
       }
     };
 
@@ -40,7 +45,16 @@ const Pricing = () => {
         </div>
 
         {/* Client-side data rendering */}
-        <Price_tab result={result} />
+        {status === "loading" && (
+          <p className="text-center" role="status">Loading plans...</p>
+        )}
+        {status === "unavailable" && (
+          <p className="text-center" role="alert">
+            We could not load our plans right now. Please try again shortly or{" "}
+            <Link href="/contact-us">contact us</Link> for pricing.
+          </p>
+        )}
+        {status === "ready" && <Price_tab result={result} />}
       </div>
     </section>
   );

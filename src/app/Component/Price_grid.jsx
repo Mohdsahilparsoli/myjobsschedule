@@ -38,17 +38,17 @@ const Price_grid = ({ result }) => {
   return (
     <div className="pricing-grid">
       {sortedResult.map((data) => {
-        const { product, unit_amount, recurring } = data;
+        const { id: priceId, product, unit_amount, recurring } = data;
         const { name, description ,id } = product;
-        const { interval } = recurring;
+        const interval = recurring?.interval;
 
         return (
-          <div className="plan-card" key={id}>
+          <div className="plan-card" key={priceId}>
             <div className="plan-header">
               <h3 className="fs-35">{name}</h3>
               <p>{description}</p>
               <div className="price">
-                ${unit_amount / 100}<small>/{interval}</small>
+                ${unit_amount / 100}{interval && <small>/{interval}</small>}
               </div>
             </div>
 

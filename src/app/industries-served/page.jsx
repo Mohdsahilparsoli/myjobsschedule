@@ -13,7 +13,7 @@ export const metadata = {
   title: 'Industries Served By My Job Schedule | Smart Scheduling for Field Professionals',
   description:
     'My Job Schedule supports professionals who travel for on-site work, helping them reduce travel time, manage appointments, and deliver reliable service across multiple home and property service industries.',
-  robots: 'noindex, nofollow',
+  alternates: { canonical: "/industries-served" },
 };
 
 const page = () => {

@@ -19,17 +19,11 @@ const Contact_form = () => {
     onSubmit: async (values, { resetForm }) => {
       try {
          setLoading(true);
-        const res = await fetch(
-      `${process.env.NEXT_PUBLIC_DOMAIN}/api/contact-us/save`,
-          {
-            method: "POST",
-            headers: {
-              "Content-Type": "application/json",
-              Authorization: `Basic ${process.env.NEXT_PUBLIC_BASIC_AUTH}`,
-            },
-            body: JSON.stringify(values),
-          },
-        );
+        const res = await fetch("/api/contact", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(values),
+        });
         const data = await res.json();
      
        
@@ -156,7 +150,7 @@ const Contact_form = () => {
           )}
         </div>
 
-        <button type="submit" className="c-btn desktop-btn">
+        <button type="submit" className="c-btn desktop-btn" disabled={loading}>
        {loading ? "Sending message..." : "Send Now"}
         </button>
       </div>

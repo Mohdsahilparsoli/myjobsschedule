@@ -15,13 +15,6 @@ const Faq = ({ items = [], mainImage }) => {
             <div className="main-content">
               <p>{item.description}</p>
             </div>
-
-            {/* Optional image per FAQ item */}
-            {item.image && (
-              <div className="faq-item-img">
-                <img src={item.image} alt="" />
-              </div>
-            )}
           </div>
         ))}
       </div>

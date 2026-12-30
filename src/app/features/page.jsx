@@ -9,7 +9,7 @@ import SearchAndBook from "../Component/SearchAndBook";
 export const metadata = {
   title: 'Features That Save Your Time | Smart Tools for Home Inspectors',
   description: 'Explore powerful features designed to help home inspectors save time, reduce driving, and complete more inspections each week. Work smarter with efficient, automated scheduling tools.',
-  robots: 'noindex, nofollow',
+  alternates: { canonical: "/features" },
 };
 
 const page = () => {

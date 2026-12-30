@@ -5,11 +5,10 @@ import Review from "../Component/Review";
 import Privacy from "../Component/Privacy";
 import "../assets/css/privacy-policy.css"
 export const metadata = {
-  title:
-    "Simple Pricing. Predictable Growth. | Affordable Plans for Home Inspectors",
+  title: "Privacy Policy | My Job Schedule",
   description:
-    "Choose the plan that fits your business size. Enjoy simple flat-rate pricing with no hidden fees and unlimited appointments across every tier—grow your inspection business with confidence.",
-  robots: "noindex, nofollow",
+    "Read how My Job Schedule collects, uses, and protects your information when you use our scheduling platform for home inspectors.",
+  alternates: { canonical: "/privacy-policy" },
 };
 
 const page = () => {

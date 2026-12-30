@@ -14,7 +14,7 @@ import Pricing_section from "../Component/Pricing_section";
 export const metadata = {
   title: 'How My Job Schedule Works | Smart Scheduling for Home Inspectors',
   description: 'Discover how our smart scheduling system helps home inspectors plan their day efficiently. Reduce travel time, stay focused in one area, and earn more without extra hours.',
-  robots: 'noindex, nofollow',
+  alternates: { canonical: "/how-it-works" },
 };
 const page = () => {
   return (

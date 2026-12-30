@@ -92,7 +92,7 @@ const Privacy = () => {
           rescheduled, or canceled on the platform, the corresponding calendar
           event is automatically created, updated, or removed through our
           system on behalf of the Organization and Inspector involved, so
-          that everyone's schedule stays accurate and conflict-free.
+          that everyone&apos;s schedule stays accurate and conflict-free.
           Organizations and Inspectors do not need to separately connect or
           manage a Google account for this to work.
         </p>

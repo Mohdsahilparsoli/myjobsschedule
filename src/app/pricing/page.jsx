@@ -11,7 +11,7 @@ export const metadata = {
     "Simple Pricing. Predictable Growth. | Affordable Plans for Home Inspectors",
   description:
     "Choose the plan that fits your business size. Enjoy simple flat-rate pricing with no hidden fees and unlimited appointments across every tier—grow your inspection business with confidence.",
-  robots: "noindex, nofollow",
+  alternates: { canonical: "/pricing" },
 };
 
 const page = () => {

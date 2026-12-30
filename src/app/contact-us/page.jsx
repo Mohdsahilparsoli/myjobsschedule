@@ -9,7 +9,7 @@ export const metadata = {
   title: "We're Here to Help You Succeed | Dedicated Support for Your Business",
   description:
     "Our team is committed to helping you get the most value from the platform. Whether you're new or experienced, we guide you in building a smooth, organized workflow tailored to your business needs.",
-  robots: "noindex, nofollow",
+  alternates: { canonical: "/contact-us" },
 };
 
 const page = () => {

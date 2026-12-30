@@ -13,6 +13,7 @@ export const metadata = {
   title: "A Smarter Schedule for Home Inspectors | Work Smarter, Inspect More",
   description:
     "My Job Schedule helps home inspectors reduce travel time, complete more inspections, and stay organized all day. Work smarter, drive less, and offer a better client experience with an optimized scheduling system.",
+  alternates: { canonical: "/" },
 };
 
 const page = () => {

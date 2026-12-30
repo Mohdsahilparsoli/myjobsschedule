@@ -1,12 +1,10 @@
-"use client";
-
-import { useEffect } from "react";
-import { usePathname } from "next/navigation";
 import { Montserrat, Caveat } from "next/font/google";
 import 'bootstrap/dist/css/bootstrap.min.css';
 import "./assets/css/global.css";
 import "./assets/css/global-responsiveness.css";
 import "react-toastify/dist/ReactToastify.css";
+import ScrollToTop from "./Component/ScrollToTop";
+import { SITE_URL } from "@/lib/site";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -20,15 +18,9 @@ const caveat = Caveat({
   weight: ["400", "600", "700"],
 });
 
-function ScrollToTop({ children }) {
-  const pathname = usePathname();
-
-  useEffect(() => {
-    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
-  }, [pathname]);
-
-  return children;
-}
+export const metadata = {
+  metadataBase: new URL(SITE_URL),
+};
 
 export default function RootLayout({ children }) {
   return (

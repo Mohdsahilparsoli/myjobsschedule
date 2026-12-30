@@ -38,7 +38,7 @@ const Header = () => {
                 <Link href="/">
                   <img
                     src="my_job_schedule_site_logo.png"
-                    alt="LendCart"
+                    alt="My Job Schedule"
                     height="84"
                     width="124"
                   />
@@ -94,7 +94,7 @@ const Header = () => {
                 </li>
 
                 <li className={isActive("/contact-us") ? "active" : ""}>
-                  <Link href="contact-us">Contact us</Link>
+                  <Link href="/contact-us">Contact us</Link>
                 </li>
               </ul>
 

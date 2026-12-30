@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useRef } from "react";
+import React, { useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Navigation } from "swiper/modules";
 import "swiper/css";
@@ -81,22 +81,22 @@ import Image from "next/image";
 // ];
 
 const CategorySlide = ({ categories }) => {
-  const prevRef = useRef(null);
-  const nextRef = useRef(null);
+  const [prevEl, setPrevEl] = useState(null);
+  const [nextEl, setNextEl] = useState(null);
 
   return (
     <div className="category-slider-section" style={{ position: "relative" }}>
       {/* Custom navigation buttons */}
       <div className="arrow-btns">
         <button
-          ref={prevRef}
+          ref={setPrevEl}
           className="custom-prev"
           aria-label="Previous slide"
         >
           <Image src="/prev.png" alt="" width={130} height={130} />
         </button>
 
-        <button ref={nextRef} className="custom-next" aria-label="Next slide">
+        <button ref={setNextEl} className="custom-next" aria-label="Next slide">
           <Image src="/next.png" alt="" width={130} height={130} />
         </button>
       </div>
@@ -111,14 +111,7 @@ const CategorySlide = ({ categories }) => {
           320: { slidesPerView: 1 },
           1000: { slidesPerView: 1.5 },
         }}
-        navigation={{
-          prevEl: prevRef.current,
-          nextEl: nextRef.current,
-        }}
-        onBeforeInit={(swiper) => {
-          swiper.params.navigation.prevEl = prevRef.current;
-          swiper.params.navigation.nextEl = nextRef.current;
-        }}
+        navigation={{ prevEl, nextEl }}
         modules={[Autoplay, Navigation]}
         className="category-swiper"
       >
